@@ -1,0 +1,5 @@
+LAB_BEGIN schema_version=1 variant=0 count=3 dropped=1 dropped=0
+LAB_EVENT seq=0 pid=1 gen=1 q=0 ev=1 st=2 cpu=0 fl=0 a0=0x0 a1=0x0
+LAB_EVENT seq=1 pid=1 gen=1 q=0 ev=4 st=2 cpu=0 fl=0 a0=0x2a a1=0x1
+LAB_EVENT seq=2 pid=2 gen=1 q=0 ev=6 st=1 cpu=0 fl=0 a0=0x0 a1=0x0
+LAB_END count=3 dropped=0

@@ -1,0 +1,32 @@
+{
+  "case": "variant2-run0",
+  "program": "lab_m1",
+  "args": [
+    "",
+    "",
+    ""
+  ],
+  "variant": 2,
+  "run": 0,
+  "expectation": "expected_failure",
+  "timeout_seconds": 120,
+  "environment": {
+    "commit": "622d2a61900024231dc20b380b1e273056eafa4c",
+    "variant": 2,
+    "build_config": "EXTRA_CFLAGS := -DLAB_M1_VARIANT=2",
+    "source_sha256": "3401c04acfd19397be6f14cc8516ec465dd44cc6b0d2ad494b3520346b79e2e1",
+    "source_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "worktree_dirty": false,
+    "compiler": "riscv64-linux-gnu-gcc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0",
+    "qemu": "QEMU emulator version 6.2.0 (Debian 1:6.2+dfsg-2ubuntu6.31)",
+    "cpus": 1,
+    "memory": "128M",
+    "trace_capacity": 4096,
+    "kernel_version": "M1-2"
+  },
+  "kernel_sha256": "ed73863921807fffe01b9cb0b7dea586641940ca2aab249e3af180cb2e7e8333",
+  "serial_sha256": "c7dd78a43bc6d413eab8ffa371883da46f61dba5d3ea36baeafe7b49ed852359",
+  "optimization": "-O",
+  "random_seed": null,
+  "trace_mode": "enabled"
+}

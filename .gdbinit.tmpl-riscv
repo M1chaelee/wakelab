@@ -1,0 +1,7 @@
+# 课程框架来源：OSLab 2026（GPL v2，按同路径对照） a5b97aa
+# 本队 Lab 9（dbdd8bc） 沿用课程文件，WakeLab 保留原实现。
+set confirm off
+set architecture riscv:rv64
+#target remote 127.0.0.1:1234
+symbol-file kernel-qemu
+set disassemble-next-line auto

@@ -1,0 +1,36 @@
+{
+  "builds": {
+    "W1": {
+      "commit": "51a01e87c1c2108db05a4fbc2618681bdf867cd7",
+      "worktree_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "706690aa3c6eed3794e2b1aa2e778c5b07f0b61556cfcbe2d2a7c64efcbdf919",
+      "source_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "worktree_dirty": false,
+      "compiler": "riscv64-linux-gnu-gcc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0",
+      "qemu": "QEMU emulator version 5.1.0",
+      "cpus": 1,
+      "memory": "128M",
+      "trace_capacity": 4096,
+      "kernel_version": "W1"
+    },
+    "B1": {
+      "commit": "51a01e87c1c2108db05a4fbc2618681bdf867cd7",
+      "worktree_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "ebac30d24425dcb9541cab67925023b5cabeedbc170541c15c098e998b80c37b",
+      "source_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "worktree_dirty": false,
+      "compiler": "riscv64-linux-gnu-gcc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0",
+      "qemu": "QEMU emulator version 5.1.0",
+      "cpus": 1,
+      "memory": "128M",
+      "trace_capacity": 4096,
+      "kernel_version": "B1"
+    }
+  },
+  "runs": 5,
+  "rounds": {
+    "solo": 5000,
+    "pair": 2000
+  },
+  "host": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35"
+}

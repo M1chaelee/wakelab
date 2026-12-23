@@ -1,0 +1,14 @@
+target
+
+# GDB 初始化文件（由 make debug 从 .gdbinit.tmpl-riscv 生成，端口与本机相关）
+.gdbinit
+
+# 由 make build 从 user/initcode.c 生成
+src/user/initcode.h
+
+/logs/
+/dist/
+__pycache__/
+*.pyc
+/.vscode/
+/build-config.mk

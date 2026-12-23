@@ -1,0 +1,32 @@
+{
+  "case": "control_fixed",
+  "program": "lab_m1",
+  "args": [
+    "",
+    "",
+    ""
+  ],
+  "variant": 0,
+  "run": 0,
+  "expectation": "fixed_trace",
+  "timeout_seconds": 120,
+  "environment": {
+    "commit": "622d2a61900024231dc20b380b1e273056eafa4c",
+    "variant": 0,
+    "build_config": "EXTRA_CFLAGS :=",
+    "source_sha256": "40e81ccbd8c5373379c7055b2c1c3f70607078f11d7f41820a2c35a9111918af",
+    "source_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "worktree_dirty": false,
+    "compiler": "riscv64-linux-gnu-gcc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0",
+    "qemu": "QEMU emulator version 6.2.0 (Debian 1:6.2+dfsg-2ubuntu6.31)",
+    "cpus": 1,
+    "memory": "128M",
+    "trace_capacity": 4096,
+    "kernel_version": "W1"
+  },
+  "kernel_sha256": "ec507277fc6b7589232f67fdaec6acae298a19c4fffd8924a7b136056bfb6c39",
+  "serial_sha256": "21b6247994003734aa9bd001a73ccf5c82a321541302bed56a2e0fc798a99df3",
+  "optimization": "-O",
+  "random_seed": null,
+  "trace_mode": "enabled"
+}

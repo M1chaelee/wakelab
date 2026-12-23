@@ -1,0 +1,8 @@
+scripts/*.sh text eol=lf
+tests/perf/SHA256SUMS text eol=lf
+.git_archival.txt export-subst text eol=lf
+tests/perf/*.log -text
+tests/perf/environment.json -text
+lessons/**/*.h text eol=lf
+docs/teaching/**/*.md text eol=lf
+docs/teaching/**/patches/*.patch text eol=lf
